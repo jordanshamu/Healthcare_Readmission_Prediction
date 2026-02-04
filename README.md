@@ -5,49 +5,57 @@ This project develops a machine learning solution to predict 30-day hospital rea
 
 Business Impact: Hospital readmissions cost $25+ billion annually, with diabetic patients facing particularly high risks. This tool helps healthcare providers identify high-risk patients before discharge for targeted care transition support.
 
-Key Features
-Comprehensive EDA with clinical insights and data quality assessment
+Key Features:
 
-Advanced Feature Engineering transforming raw EHR data into meaningful predictors
+- Comprehensive EDA with clinical insights and data quality assessment
 
-Multiple ML Models including Logistic Regression, Random Forest, and XGBoost
+- Advanced Feature Engineering transforming raw EHR data into meaningful predictors
 
-Model Interpretability using SHAP values for clinical transparency
+- Multiple ML Models including Logistic Regression, Random Forest, and XGBoost
 
-Class Imbalance Handling through strategic sampling and weighting techniques
+- Model Interpretability using SHAP values for clinical transparency
 
-Dataset
-Source: Diabetes 130-US Hospitals Dataset from UCI Machine Learning Repository
+- Class Imbalance Handling through strategic sampling and weighting techniques
 
-Size: 100,000+ patient encounters, 50+ clinical features
+Dataset:
 
-Target: Binary classification for readmission within 30 days
+- Source: Diabetes 130-US Hospitals Dataset from UCI Machine Learning Repository
 
-Key Insights
+- Size: 100,000+ patient encounters, 50+ clinical features
+
+- Target: Binary classification for readmission within 30 days
+
+Key Insights:
+
 Data Discovery
-Significant class imbalance (11.2% readmission rate)
 
-"Missing" test data actually represents clinical "test not ordered" decisions
+- Significant class imbalance (11.2% readmission rate)
 
-Young diabetic patients (20-30 years) have highest readmission rates (14.3%)
+- "Missing" test data actually represents clinical "test not ordered" decisions
+
+- Young diabetic patients (20-30 years) have highest readmission rates (14.3%)
 
 Clinical Risk Factors
-Insulin usage patterns show 26% higher readmission risk
 
-Medication changes during hospitalization signal higher risk
+- Insulin usage patterns show 26% higher readmission risk
 
-Past healthcare utilization strongly predicts future readmissions
+- Medication changes during hospitalization signal higher risk
+
+- Past healthcare utilization strongly predicts future readmissions
 
 Model Performance
-Best Model: Tuned Random Forest
 
-ROC-AUC: 0.647
+- Best Model: Tuned Random Forest
 
-Recall: 45% (catches nearly half of actual readmissions)
+- ROC-AUC: 0.647
 
-Precision: 18% (clinically useful for risk stratification)
+- Recall: 45% (catches nearly half of actual readmissions)
 
- Installation & Usage
+- Precision: 18% (clinically useful for risk stratification)
+
+
+Installation & Usage:
+
 Clone the repository
 
 bash
@@ -63,40 +71,40 @@ Open notebooks/EDA, Feature Engineering, and Modeling .ipynb
 
 Execute cells sequentially to reproduce the analysis
 
-Technical Implementation
 
-Technical Implementation
-Technologies Used
-Python: Pandas, NumPy, Scikit-learn, XGBoost
 
-Visualization: Matplotlib, Seaborn, SHAP
+Technologies Used:
+- Python: Pandas, NumPy, Scikit-learn, XGBoost
 
-Modeling: Logistic Regression, Random Forest, XGBoost
+- Visualization: Matplotlib, Seaborn, SHAP
 
-Evaluation: ROC-AUC, Precision-Recall, Classification Metrics
+- Modeling: Logistic Regression, Random Forest, XGBoost
 
-Key Methodologies
-Clinical feature engineering and ICD-9 code grouping
+- Evaluation: ROC-AUC, Precision-Recall, Classification Metrics
 
-Strategic handling of healthcare-specific data patterns
 
-Model interpretability for clinical decision support
+Key Methodologies:
+- Clinical feature engineering and ICD-9 code grouping
 
-Comprehensive evaluation with healthcare context
+- Strategic handling of healthcare-specific data patterns
+
+- Model interpretability for clinical decision support
+
+- Comprehensive evaluation with healthcare context
+
 
 Results & Impact
+
 The model successfully:
 
-Identifies high-risk patients with 45% recall
+- Identifies high-risk patients with 45% recall
 
-Provides interpretable risk factors using SHAP analysis
+- Provides interpretable risk factors using SHAP analysis
 
-Enables targeted interventions for preventable readmissions
+- Enables targeted interventions for preventable readmissions
+  
+- Demonstrates real world clinical utility and actionability
 
-Demonstrates real-world clinical utility and actionability
-
-Contributing
-This is a portfolio project, but suggestions and improvements are welcome! Feel free to fork the repository and submit pull requests.
 
 License
 This project is open source and available under the MIT License.
